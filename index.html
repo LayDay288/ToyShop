@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KiddyLand - ร้านขายของเล่นเสริมพัฒนาการเด็กสุดพรีเมียม</title>
+    <meta name="description" content="KiddyLand ร้านขายของเล่นเด็กสุดพรีเมียม ตัวต่อ บล็อกไม้ สกุชชี่ ตุ๊กตา เสริมพัฒนาการและความคิดสร้างสรรค์">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo" id="logo-brand">
+                <span class="logo-icon">🧸</span>
+                <span class="logo-text">Kiddy<span>Land</span></span>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="เมนู">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <!-- Category: ตัวต่อ -->
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link" data-category="blocks">
+                            ตัวต่อ <span class="arrow">▼</span>
+                        </a>
+                        <div class="dropdown-content">
+                            <div class="dropdown-section">
+                                <h4>เลือกตามสี</h4>
+                                <a href="#" data-filter-type="color" data-filter-val="แดง" data-filter-cat="blocks">🔴 สีแดง</a>
+                                <a href="#" data-filter-type="color" data-filter-val="น้ำเงิน" data-filter-cat="blocks">🔵 สีน้ำเงิน</a>
+                                <a href="#" data-filter-type="color" data-filter-val="เหลือง" data-filter-cat="blocks">🟡 สีเหลือง</a>
+                            </div>
+                            <div class="dropdown-section">
+                                <h4>เลือกตามรูปทรง</h4>
+                                <a href="#" data-filter-type="shape" data-filter-val="ลูกบาศก์" data-filter-cat="blocks">📦 ลูกบาศก์</a>
+                                <a href="#" data-filter-type="shape" data-filter-val="ทรงกระบอก" data-filter-cat="blocks">🧪 ทรงกระบอก</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Category: บล็อกไม้ -->
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link" data-category="wooden">
+                            บล็อกไม้ <span class="arrow">▼</span>
+                        </a>
+                        <div class="dropdown-content">
+                            <div class="dropdown-section">
+                                <h4>เลือกตามสี</h4>
+                                <a href="#" data-filter-type="color" data-filter-val="ไม้ธรรมชาติ" data-filter-cat="wooden">🪵 ไม้ธรรมชาติ</a>
+                                <a href="#" data-filter-type="color" data-filter-val="พาสเทล" data-filter-cat="wooden">🎨 สีพาสเทล</a>
+                            </div>
+                            <div class="dropdown-section">
+                                <h4>เลือกตามรูปทรง</h4>
+                                <a href="#" data-filter-type="shape" data-filter-val="สามเหลี่ยม" data-filter-cat="wooden">🔺 สามเหลี่ยม</a>
+                                <a href="#" data-filter-type="shape" data-filter-val="สี่เหลี่ยม" data-filter-cat="wooden">⬜ สี่เหลี่ยม</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Category: สกุชชี่ -->
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link" data-category="squishy">
+                            สกุชชี่ <span class="arrow">▼</span>
+                        </a>
+                        <div class="dropdown-content">
+                            <div class="dropdown-section">
+                                <h4>เลือกตามสี</h4>
+                                <a href="#" data-filter-type="color" data-filter-val="ชมพู" data-filter-cat="squishy">🌸 สีชมพู</a>
+                                <a href="#" data-filter-type="color" data-filter-val="เหลือง" data-filter-cat="squishy">💛 สีเหลือง</a>
+                            </div>
+                            <div class="dropdown-section">
+                                <h4>เลือกตามรูปทรง</h4>
+                                <a href="#" data-filter-type="shape" data-filter-val="ขนมปัง" data-filter-cat="squishy">🍞 รูปขนมปัง</a>
+                                <a href="#" data-filter-type="shape" data-filter-val="แมว" data-filter-cat="squishy">🐱 รูปน้องแมว</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Category: ตุ๊กตา -->
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link" data-category="doll">
+                            ตุ๊กตา <span class="arrow">▼</span>
+                        </a>
+                        <div class="dropdown-content">
+                            <div class="dropdown-section">
+                                <h4>เลือกตามสี</h4>
+                                <a href="#" data-filter-type="color" data-filter-val="ขาว" data-filter-cat="doll">⚪ สีขาว</a>
+                                <a href="#" data-filter-type="color" data-filter-val="น้ำตาล" data-filter-cat="doll">🐻 สีน้ำตาล</a>
+                            </div>
+                            <div class="dropdown-section">
+                                <h4>เลือกตามรูปทรง</h4>
+                                <a href="#" data-filter-type="shape" data-filter-val="หมี" data-filter-cat="doll">🧸 รูปหมี</a>
+                                <a href="#" data-filter-type="shape" data-filter-val="กระต่าย" data-filter-cat="doll">🐰 รูปกระต่าย</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Actions (Cart & Member) -->
+            <div class="header-actions">
+                <button class="action-btn" id="member-btn" aria-label="ข้อมูลสมาชิก">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </button>
+                <button class="action-btn cart-toggle" id="cart-btn" aria-label="ตะกร้าสินค้า">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" x2="21" y1="6" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-tag">🌟 New Collection 2026</span>
+                    <h1 class="hero-title">ของเล่นพัฒนาการ<br>เพื่อจินตนาการไม่รู้จบ</h1>
+                    <p class="hero-desc">เติมเต็มรอยยิ้มและการเรียนรู้ด้วยตัวต่อ บล็อกไม้ สกุชชี่นุ่มนิ่ม และตุ๊กตาสุดน่ารักที่คัดสรรมาอย่างพิถีพิถันเพื่อเสริมสร้างทักษะรอบด้าน ปลอดภัย ไร้กังวลสำหรับเด็กทุกวัย</p>
+                    <div class="hero-btns">
+                        <a href="#products-section" class="btn btn-primary btn-lg">ช้อปเลยวันนี้</a>
+                        <a href="#about-section" class="btn btn-outline btn-lg">ดูเพิ่มเติม</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-bg"></div>
+                    <img src="assets/images/hero-banner.png" alt="ของเล่นเสริมพัฒนาการ KiddyLand" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Filter Bar / Status -->
+        <section class="filter-status-container" id="filter-status-bar" style="display: none;">
+            <div class="container">
+                <div class="filter-flex">
+                    <span class="filter-label">ฟิลเตอร์ปัจจุบัน:</span>
+                    <div class="active-filters" id="active-filters-list">
+                        <!-- Filters tags injected here by JS -->
+                    </div>
+                    <button class="clear-filters-btn" id="clear-filters-btn">ล้างทั้งหมด</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section" id="products-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">สินค้ามาใหม่ (New Arrivals)</h2>
+                    <p class="section-subtitle">เลือกซื้อสินค้าโปรโมชั่นสุดพิเศษและสนุกสนานไปด้วยกัน</p>
+                </div>
+
+                <div class="product-grid" id="product-grid">
+                    <!-- Dynamic Product Cards Injected Here via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Services Section (For aesthetics) -->
+        <section class="about-section" id="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-icon">🛡️</div>
+                        <h3>ปลอดภัย 100%</h3>
+                        <p>ผลิตจากวัสดุที่เป็นมิตรต่อสิ่งแวดล้อม ไร้สารเคมีตกค้าง ผ่านมาตรฐาน มอก.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">🚀</div>
+                        <h3>จัดส่งรวดเร็ว</h3>
+                        <p>ได้รับของภายใน 1-2 วันทำการ พร้อมการแพ็คพัสดุกันกระแทกหนาแน่น</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">💝</div>
+                        <h3>รับประกันความพึงพอใจ</h3>
+                        <p>เปลี่ยนคืนสินค้าได้ภายใน 7 วัน หากพบชำรุดเสียหายจากการผลิต</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo">
+                    <span class="logo-icon">🧸</span>
+                    <span class="logo-text">Kiddy<span>Land</span></span>
+                </a>
+                <p class="footer-desc">ความสุขและรอยยิ้มของเด็กๆ คือสิ่งสำคัญที่สุดของเรา ของเล่นพรีเมียม แข็งแรง ทนทาน และเสริมสร้างจินตนาการอย่างสมบูรณ์แบบ</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">🔵 Facebook</a>
+                    <a href="#" aria-label="Instagram">📸 Instagram</a>
+                    <a href="#" aria-label="Line">💚 Line Official</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>หมวดหมู่สินค้า</h3>
+                <ul>
+                    <li><a href="#" data-footer-cat="blocks">ตัวต่อเสริมทักษะ</a></li>
+                    <li><a href="#" data-footer-cat="wooden">บล็อกไม้ธรรมชาติ</a></li>
+                    <li><a href="#" data-footer-cat="squishy">สกุชชี่น่ารัก บีบฟิน</a></li>
+                    <li><a href="#" data-footer-cat="doll">ตุ๊กตานุ่มนิ่ม</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>ช่วยเหลือ & ติดต่อ</h3>
+                <ul>
+                    <li><a href="#">คำถามที่พบบ่อย (FAQs)</a></li>
+                    <li><a href="#">นโยบายการคืนสินค้า</a></li>
+                    <li><a href="#">ช่องทางการชำระเงิน</a></li>
+                    <li><strong>เบอร์โทร:</strong> 02-123-4567</li>
+                    <li><strong>อีเมล:</strong> support@kiddyland.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 KiddyLand Toy Shop. All Rights Reserved. ออกแบบเพื่อส่งต่อความสุข</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL: Product Detail -->
+    <div class="modal" id="detail-modal">
+        <div class="modal-backdrop" id="detail-backdrop"></div>
+        <div class="modal-wrapper">
+            <div class="modal-content">
+                <button class="modal-close" id="close-detail-modal" aria-label="ปิด">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"></line><line x1="6" x2="18" y1="6" y2="18"></line></svg>
+                </button>
+                <div class="detail-grid">
+                    <div class="detail-img-container">
+                        <img src="" alt="" id="modal-product-img">
+                    </div>
+                    <div class="detail-info">
+                        <span class="detail-category" id="modal-product-cat">หมวดหมู่</span>
+                        <h3 class="detail-title" id="modal-product-title">ชื่อสินค้าของเล่น</h3>
+                        <div class="detail-price-row">
+                            <span class="detail-price" id="modal-product-price">฿0.00</span>
+                            <span class="detail-stock">✓ มีสินค้าพร้อมส่ง</span>
+                        </div>
+                        <p class="detail-description" id="modal-product-desc">
+                            คำอธิบายเกี่ยวกับของเล่นชิ้นนี้ ของเล่นชิ้นนี้จะช่วยส่งเสริมพัฒนาการด้านความคิดสร้างสรรค์ ทักษะการแก้ปัญหา และพัฒนาการทางอารมณ์ของเด็กๆ ได้เป็นอย่างดี
+                        </p>
+
+                        <!-- Attribute Labels -->
+                        <div class="detail-attributes">
+                            <div class="detail-attribute">
+                                <strong>🎨 สี:</strong> <span id="modal-product-color">-</span>
+                            </div>
+                            <div class="detail-attribute">
+                                <strong>📐 รูปทรง:</strong> <span id="modal-product-shape">-</span>
+                            </div>
+                        </div>
+
+                        <!-- Quantity Selector and Action -->
+                        <div class="detail-actions">
+                            <div class="qty-selector">
+                                <button id="qty-minus" aria-label="ลดจำนวน">−</button>
+                                <input type="number" id="qty-input" value="1" min="1" max="99">
+                                <button id="qty-plus" aria-label="เพิ่มจำนวน">+</button>
+                            </div>
+                            <button class="btn btn-primary" id="modal-add-to-cart">
+                                ใส่ตะกร้าสินค้า
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DRAWER: Shopping Cart -->
+    <div class="drawer" id="cart-drawer">
+        <div class="drawer-backdrop" id="cart-backdrop"></div>
+        <div class="drawer-content">
+            <div class="drawer-header">
+                <h3>ตะกร้าสินค้าของคุณ (<span id="cart-drawer-count">0</span>)</h3>
+                <button class="drawer-close" id="close-cart-drawer" aria-label="ปิด">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"></line><line x1="6" x2="18" y1="6" y2="18"></line></svg>
+                </button>
+            </div>
+            
+            <div class="drawer-body" id="cart-items-container">
+                <!-- Cart items list dynamically injected -->
+                <div class="empty-cart-state">
+                    <div class="empty-cart-icon">🛒</div>
+                    <p>ยังไม่มีของในตะกร้าเลยจ้า</p>
+                    <a href="#products-section" class="btn btn-primary" id="start-shopping-btn">เริ่มช้อปเลย!</a>
+                </div>
+            </div>
+
+            <div class="drawer-footer">
+                <div class="price-summary">
+                    <span>ราคารวมทั้งหมด:</span>
+                    <span class="total-price" id="cart-total-price">฿0.00</span>
+                </div>
+                <button class="btn btn-primary btn-block" id="checkout-btn">ดำเนินการสั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: Member / Login -->
+    <div class="modal" id="member-modal">
+        <div class="modal-backdrop" id="member-backdrop"></div>
+        <div class="modal-wrapper modal-wrapper-sm">
+            <div class="modal-content">
+                <button class="modal-close" id="close-member-modal" aria-label="ปิด">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"></line><line x1="6" x2="18" y1="6" y2="18"></line></svg>
+                </button>
+                <div class="member-form-container">
+                    <div class="member-header">
+                        <h2>ยินดีต้อนรับสู่ KiddyLand</h2>
+                        <p>เข้าสู่ระบบสมาชิกเพื่อรับสิทธิพิเศษและส่วนลดมากมาย</p>
+                    </div>
+                    <form id="login-form" onsubmit="event.preventDefault(); alert('เข้าสู่ระบบสำเร็จ! ขอต้อนรับสมาชิกสุดพิเศษ'); document.getElementById('member-modal').classList.remove('active');">
+                        <div class="form-group">
+                            <label for="login-email">อีเมล / เบอร์โทรศัพท์</label>
+                            <input type="text" id="login-email" required placeholder="example@kiddyland.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">รหัสผ่าน</label>
+                            <input type="password" id="login-password" required placeholder="••••••••">
+                        </div>
+                        <div class="form-forgot">
+                            <a href="#">ลืมรหัสผ่าน?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">เข้าสู่ระบบ</button>
+                    </form>
+                    <div class="member-divider"><span>หรือ</span></div>
+                    <div class="member-footer-text">
+                        ยังไม่มีบัญชีใช่หรือไม่? <a href="#" onclick="alert('ระบบเปิดลงทะเบียนเร็วๆ นี้! อดใจรอสักครู่นะคะ')">สมัครสมาชิกใหม่</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Core Script -->
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
